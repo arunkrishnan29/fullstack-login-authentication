@@ -4,4 +4,5 @@ export const PAGES = [
   { path: '/standard-info', label: 'Standard Users', roles: ['admin'] },
 ]
 
-export const rolesFor = (path) => PAGES.find((p) => p.path === path).rolesfvg
+// export const rolesFor = (path) => PAGES.find((p) => p.path === path).rolesfvg
+export const rolesFor = (path) => PAGES.find((p) => p.path === path).roles
